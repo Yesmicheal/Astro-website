@@ -1,4 +1,8 @@
 ---
+const name = "Micheal";
+const role = "Developer";
+const bio = "I am a web developer with a passion for building websites and web applications.";
+console.log(name);;
 ---
 
 <html lang="en">
@@ -8,9 +12,11 @@
 		<link rel="icon" href="/favicon.ico" />
 		<meta name="viewport" content="width=device-width" />
 		<meta name="generator" content={Astro.generator} />
-		<title>Astro</title>
+		<title>{name}</title>
 	</head>
 	<body>
-		<h1>Astro</h1>
+		<h1>{name}</h1>
+		<p>{role}</p>
+		<p>{bio}</p>
 	</body>
 </html>
