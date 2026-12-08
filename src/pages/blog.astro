@@ -1,8 +1,9 @@
 ---
+const PageTitle = "My Learning Blog"
 const name = "Micheal";
 const role = "Developer";
 const bio = "I am a design engineer with a passion for building websites and web applications.";
-console.log(name);
+
 ---
 
 <html lang="en">
@@ -17,7 +18,7 @@ console.log(name);
 	<body>
 		<a href="/">Home</a>
 		<a href="/about/">About</a>
-    <h1>My Astro Learning Blog</h1>
+    <h1>{PageTitle}</h1>
     <p>This is where I will post about my journey learning Astro.</p>
 		<ul>
       		<li><a href="/posts/post-1/">First Post</a></li>
